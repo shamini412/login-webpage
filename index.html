@@ -1,92 +1,87 @@
-
-<!DOCTYPE html>
-<html>
 <head>
-    <title>Student Registration Form</title>
+    <title>Student Registration</title>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 
+<!-- <img class="logo" src="./images (1).png" alt="Sathyabama Institute of Science and Technology logo"> -->
 <h2>Student Registration Form</h2>
 
-<form id="registerForm">
+<form onsubmit="return validateForm()">
 
-    Username:
-    <input type="text" id="username" required>
-    <br><br>
+<div id="loginSection">
+Username:
+<input type="text" id="username" required>
+<br><br>
 
-    Password:
-    <input type="password" id="password" required>
-    <br><br>
+Password:
+<input type="password" id="password" required>
+<br><br>
 
-    <button type="button" onclick="checkLogin()">Check Login</button>
+<input type="button" value="Submit" onclick="validateLogin()">
+<br><br>
+</div>
 
-    <p id="loginMessage"></p>
+<div id="registrationDetails" hidden>
+Student Name:
+<input type="text" id="studentName" required>
+<br><br>
 
-    <hr>
+Email:
+<input type="email" required>
+<br><br>
 
-    Student Name:
-    <input type="text" id="name" required>
-    <br><br>
+Age:
+<input type="number" id="age" min="1" max="29" required>
+<br><br>
 
-    Email:
-    <input type="email" id="email" required>
-    <br><br>
+mobile number:
+<input type="number" id="mobile no:" required>
+<br><br>
 
-    Age:
-    <input type="number" id="age" required>
-    <br><br>
+Date of Birth:
+<input type="date" id="dob" required>
+<br><br>
 
-    Phone:
-    <input type="tel" id="phone" required>
-    <br><br>
+Gender:
+<select required>
+    <option value="">Select</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+</select>
+<br><br>
 
-    DOB:
-    <input type="date" id="dob" required>
-    <br><br>
+Department:
+<select required>
+    <option value="">Select</option>
+    <option>CSE</option>
+    <option>IT</option>
+    <option>ECE</option>
+    <option>EEE</option>
+</select>
+<br><br>
 
-    Gender:
-    <select id="gender" required>
-        <option value="">Select Gender</option>
-        <option>Male</option>
-        <option>Female</option>
-        <option>Other</option>
-    </select>
-    <br><br>
+Event:
+<select required>
+    <option value="">Select</option>
+    <option>Quiz</option>
+    <option>Paper Presentation</option>
+    <option>Coding</option>
+    <option>Web Designing</option>
+</select>
+<br><br>
 
-    Department:
-    <select id="dept" required>
-        <option value="">Select Department</option>
-        <option>CSE</option>
-        <option>ECE</option>
-        <option>EEE</option>
-        <option>IT</option>
-        <option>MECH</option>
-        <option>CIVIL</option>
-    </select>
-    <br><br>
+Address:
+<textarea required></textarea>
+<br><br>
 
-    Event:
-    <select id="event" required>
-        <option value="">Select Event</option>
-        <option>Paper Presentation</option>
-        <option>Quiz Competition</option>
-        <option>Web Designing</option>
-        <option>Coding Competition</option>
-        <option>Workshop</option>
-    </select>
-    <br><br>
-
-    Address:
-    <textarea id="address" required></textarea>
-    <br><br>
-
-    <button type="submit">Submit</button>
-
-    <p id="message"></p>
+<input type="submit" value="Submit Registration">
+</div>
 
 </form>
-
-<script src="script.js"></script>
 
 </body>
 </html>
